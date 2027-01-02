@@ -1,2 +1,9 @@
-# Python
-My Python programming journey - learning fundamentals , practicing coding concepts , solving problems and building projects from beginner to advanced level.
+# Hi, I'm Kiran 👋
+
+Computer Engineering Student | Aspiring Quantitative Researcher
+
+## Current Learning
+- Python
+- Mathematics and Statistics
+- Financial Markets
+- Quantitative Finance
